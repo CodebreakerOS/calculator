@@ -1,9 +1,10 @@
 # Calculator
 
-A Python 3 calculator used from the Terminal, built step by step in SCCM4910.
+A Python calculator used from the Terminal, built step-by-step in SCCM4910; extended by the coursework.
 
 ## What it will do
-Add, subtract, multiply and divide two numbers; display the result.
+- Be able to conduct the operations: add, subtract, multiply and divide
+- Calculate the answers to a given csv file of expressions
 
 ## How to run it
 Use the run script: ./run.sh
